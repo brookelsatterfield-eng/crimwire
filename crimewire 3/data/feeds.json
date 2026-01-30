@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Law & Crime",
+    "url": "https://lawandcrime.com/feed/",
+    "tags": ["legal", "crime", "court"]
+  },
+  {
+    "name": "NBC News Crime",
+    "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+    "tags": ["national", "crime"]
+  },
+  {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/latest/rss/main",
+    "tags": ["national", "crime"]
+  },
+  {
+    "name": "Fox News US",
+    "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+    "tags": ["national", "crime"]
+  },
+  {
+    "name": "CNN US",
+    "url": "http://rss.cnn.com/rss/cnn_us.rss",
+    "tags": ["national"]
+  }
+]

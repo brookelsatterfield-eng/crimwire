@@ -1,0 +1,98 @@
+[
+  {
+    "id": "u_sample1",
+    "source": "Law & Crime",
+    "title": "Bryan Kohberger defense files new motion challenging DNA evidence in Idaho murders case",
+    "link": "https://lawandcrime.com/",
+    "publishedAt": "2026-01-30T14:30:00.000Z",
+    "tags": ["legal", "crime", "court"]
+  },
+  {
+    "id": "u_sample2",
+    "source": "NBC News Crime",
+    "title": "Bryan Kohberger trial: Major developments expected as defense prepares strategy",
+    "link": "https://www.nbcnews.com/",
+    "publishedAt": "2026-01-29T18:00:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample3",
+    "source": "CBS News",
+    "title": "Idaho murders update: New details emerge about Kohberger's alibi claims",
+    "link": "https://www.cbsnews.com/",
+    "publishedAt": "2026-01-29T10:15:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample4",
+    "source": "Law & Crime",
+    "title": "Alex Murdaugh appeals murder conviction, attorneys cite new evidence",
+    "link": "https://lawandcrime.com/",
+    "publishedAt": "2026-01-28T16:45:00.000Z",
+    "tags": ["legal", "crime", "court"]
+  },
+  {
+    "id": "u_sample5",
+    "source": "Fox News US",
+    "title": "Murdaugh family property searches reveal additional evidence in ongoing investigation",
+    "link": "https://www.foxnews.com/",
+    "publishedAt": "2026-01-27T12:00:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample6",
+    "source": "NBC News Crime",
+    "title": "Gilgo Beach suspect Rex Heuermann faces additional charges in Long Island serial killings",
+    "link": "https://www.nbcnews.com/",
+    "publishedAt": "2026-01-30T09:00:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample7",
+    "source": "CBS News",
+    "title": "Gilgo Beach investigation: Police search new location connected to Heuermann",
+    "link": "https://www.cbsnews.com/",
+    "publishedAt": "2026-01-28T20:30:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample8",
+    "source": "Law & Crime",
+    "title": "Delphi murders trial: Defense presents alternative suspect theory in court",
+    "link": "https://lawandcrime.com/",
+    "publishedAt": "2026-01-29T14:00:00.000Z",
+    "tags": ["legal", "crime", "court"]
+  },
+  {
+    "id": "u_sample9",
+    "source": "CNN US",
+    "title": "Delphi case: Judge rules on key evidence admissibility ahead of trial",
+    "link": "https://www.cnn.com/",
+    "publishedAt": "2026-01-26T11:00:00.000Z",
+    "tags": ["national"]
+  },
+  {
+    "id": "u_sample10",
+    "source": "Fox News US",
+    "title": "Lori Vallow Daybell case: Prosecutors respond to appeal arguments",
+    "link": "https://www.foxnews.com/",
+    "publishedAt": "2026-01-25T15:30:00.000Z",
+    "tags": ["national", "crime"]
+  },
+  {
+    "id": "u_sample11",
+    "source": "Law & Crime",
+    "title": "Chad Daybell trial update: New testimony reveals extent of manipulation",
+    "link": "https://lawandcrime.com/",
+    "publishedAt": "2026-01-24T13:45:00.000Z",
+    "tags": ["legal", "crime", "court"]
+  },
+  {
+    "id": "u_sample12",
+    "source": "NBC News Crime",
+    "title": "Cold case breakthrough: DNA evidence leads to arrest in 1985 murder",
+    "link": "https://www.nbcnews.com/",
+    "publishedAt": "2026-01-30T08:00:00.000Z",
+    "tags": ["national", "crime"]
+  }
+]
